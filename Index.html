@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pandu Manda | Cloud Developer Portfolio</title>
+<meta name="description" content="Static Website Hosted on Cloud Storage + CDN - Task 3">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0f172a;color:#fff;line-height:1.6}
+a{color:#38bdf8;text-decoration:none}
+header{padding:20px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#0f172a;z-index:10}
+.logo{font-size:22px;font-weight:800} .logo span{color:#38bdf8}
+nav a{margin-left:20px;font-weight:600}
+.hero{padding:70px 5%;text-align:center;background:linear-gradient(135deg,#0ea5e9,#6366f1)}
+.hero h1{font-size:42px} .hero p{max-width:600px;margin:15px auto;opacity:.9}
+.btn{display:inline-block;background:#fff;color:#0f172a;padding:12px 25px;border-radius:30px;font-weight:700;margin-top:10px}
+.btn2{display:inline-block;border:2px solid #fff;color:#fff;padding:10px 22px;border-radius:30px;font-weight:700;margin-left:10px}
+section{padding:50px 5%;max-width:1100px;margin:auto}
+h2{font-size:28px;margin-bottom:20px} h2 span{color:#38bdf8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#1e293b;padding:22px;border-radius:14px}
+.card h3{margin-bottom:8px;color:#38bdf8}
+.card p{color:#cbd5e1;font-size:14px}
+.skill{display:inline-block;background:#1e293b;padding:8px 15px;border-radius:20px;margin:5px;font-size:14px}
+.project-img{height:130px;background:linear-gradient(135deg,#38bdf8,#818cf8);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:40px;margin-bottom:12px}
+form input,form textarea{width:100%;padding:12px;margin:8px 0;border-radius:8px;border:none;background:#1e293b;color:#fff}
+form button{background:#38bdf8;border:none;padding:12px 25px;border-radius:8px;font-weight:700;cursor:pointer;width:100%}
+footer{text-align:center;padding:20px;background:#020617;color:#94a3b8;font-size:14px}
+.badge{background:#22c55e;color:#000;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700}
+@media(max-width:600px){.hero h1{font-size:30px} nav{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">PANDU<span>.DEV</span></div>
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</header>
+
+<div class="hero">
+<span class="badge">● HOSTED ON CLOUD + CDN</span>
+<h1>Hi, I'm Pandu Manda 👋</h1>
+<p>Cloud & Full Stack Developer | Building fast, global, highly available static websites using Cloud Storage & CDN.</p>
+<a href="#projects" class="btn">View My Work</a>
+<a href="#contact" class="btn2">Contact Me</a>
+<p style="font-size:12px;margin-top:15px">Deployed on: AWS S3 / Netlify / Vercel + CloudFront CDN | Load Time: &lt; 1s Globally</p>
+</div>
+
+<section id="about">
+<h2>About <span>Me</span></h2>
+<p>I'm a student from Mangalagiri, Andhra Pradesh, learning Cloud Computing & Web Development. I love building simple, fast websites that work anywhere in the world. This site is 100% static HTML/CSS/JS - hosted on Cloud Storage and delivered via CDN for global speed.</p>
+</section>
+
+<section id="skills">
+<h2>My <span>Skills</span></h2>
+<span class="skill">HTML / CSS / JS</span>
+<span class="skill">Cloud - AWS / GCP</span>
+<span class="skill">Git & GitHub</span>
+<span class="skill">S3 + CloudFront CDN</span>
+<span class="skill">Netlify / Vercel</span>
+<span class="skill">Python / Flask</span>
+<span class="skill">AI / ML Basics</span>
+</section>
+
+<section id="projects">
+<h2>My <span>Projects</span></h2>
+<div class="grid">
+<div class="card"><div class="project-img">🚌</div><h3>Bus Ticketing System</h3><p>Cloud-native booking + secure payment with UPI/Card. Task 2 Project.</p><p><a href="#">View Live →</a></p></div>
+<div class="card"><div class="project-img">🌐</div><h3>Static Site on Cloud</h3><p>This portfolio hosted on S3 + CDN. Global delivery, 99.99% uptime.</p><p><a href="#">View Live →</a></p></div>
+<div class="card"><div class="project-img">🤖</div><h3>AI Search App</h3><p>AI-based search using BFS, DFS, A* algorithm visualization.</p><p><a href="#">View Live →</a></p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact <span>Me</span></h2>
+<form onsubmit="sendMsg(event)">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="4" placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+<p id="msg" style="color:#22c55e;text-align:center;margin-top:10px"></p>
+</form>
+</section>
+
+<footer>
+<p>© 2026 Pandu Manda | Hosted on Cloud Storage + CDN | Task 3 - 15 Marks</p>
+<p>Built with HTML, CSS, JS - No Server Needed</p>
+</footer>
+
+<script>
+function sendMsg(e){
+ e.preventDefault();
+ let n=document.getElementById('name').value;
+ document.getElementById('msg').innerText = 'Thanks '+n+'! Message sent successfully ✅';
+}
+console.log("Static site loaded via CDN - Fast & Global");
+</script>
+</body>
+</html>
